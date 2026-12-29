@@ -73,4 +73,4 @@ Don't forget to subscribe to Netlas.io on social networks:
 * Company news on [Linkedin](https://www.linkedin.com/company/netlas-io/)
 
 
-![My stats](https://github-readme-stats.vercel.app/api?username=netlas-io&count_private=true&show_icons=true&theme=dark)
+![My stats](https://github-stats-extended.vercel.app/api?username=netlas-io&count_private=true&show_icons=true&theme=dark)
