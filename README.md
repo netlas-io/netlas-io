@@ -68,8 +68,7 @@ Don't forget to subscribe to Netlas.io on social networks:
 
 
 * *Hot CVEs and queries to search vulnerabe devices on [Twitter](https://twitter.com/Netlas_io) / [Telegram](https://t.me/netlas)*
-* Tips and How-to's on [Medium](https://netlas.medium.com/)
-* CVE in-depth analysis on [Reddit](https://www.reddit.com/user/netlas_io)
+* News, support and CVEs on [Netlas Discord Server](https://nt.ls/discord)
 * Company news on [Linkedin](https://www.linkedin.com/company/netlas-io/)
 
 
